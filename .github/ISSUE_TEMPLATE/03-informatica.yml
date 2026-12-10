@@ -50,6 +50,7 @@ body:
         - "DB"
         - "SQL"
         - "Esercizi"
+        - "Web App"
         - "Nuovo argomento"
     validations:
       required: true
